@@ -3,6 +3,8 @@
 ## Authors
 Hui Cai, Israel Diego, Yifei Lu, Rick (Yuankang) Xiong, Xinye Xu, Yuan Yin
 
+Team Submartingale studied U.S. corporate bond credit-spread forecasts for the 2019 IAQF student competition. The [project guide to credit-spread forecasting](https://israeldi.github.io/projects/iaqf-2019-credit-spread-forecasting/) explains how the team evaluated spread levels and the direction of changes. It links to the original report and the archived source code.
+
 ### MODEL LEARN WEB
 https://machinelearningmastery.com/time-series-prediction-lstm-recurrent-neural-networks-python-keras/
 
