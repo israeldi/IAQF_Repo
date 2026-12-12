@@ -1,9 +1,18 @@
-# IAQF Repo
+# Forecasting Credit Spreads with Machine Learning (2019 IAQF)
 
 ## Authors
 Hui Cai, Israel Diego, Yifei Lu, Rick (Yuankang) Xiong, Xinye Xu, Yuan Yin
 
 Team Submartingale studied U.S. corporate bond credit-spread forecasts for the 2019 IAQF student competition. The [project guide to credit-spread forecasting](https://israeldi.github.io/projects/iaqf-2019-credit-spread-forecasting/) explains how the team evaluated spread levels and the direction of changes. It links to the original report and the archived source code.
+
+## Original report and model code
+
+Team Submartingale was one of five winners in the 2019 student competition. [University of Michigan announcement](https://sites.lsa.umich.edu/quant/july-2019-university-of-michigan-quant-program-students-win-iaqf-student-competition/) · [IAQF results](https://www.iaqf.org/page-1770762)
+
+- [Original team report (PDF)](https://github.com/israeldi/IAQF_Repo/blob/aaac6f6d59bee4c127118e1e24266370c2064cd1/IAQF_Umich_Report.pdf) compares Vasicek, random forest, Bayesian additive regression trees (BART), and long short-term memory (LSTM) models. Sections 3.3 and 3.4 explain BART and LSTM. Figure 17 reports error in the predicted spread level and accuracy for the direction of daily changes as separate measures.
+- [Competition problem (PDF)](https://github.com/israeldi/IAQF_Repo/blob/aaac6f6d59bee4c127118e1e24266370c2064cd1/IAQF%20Problem%202019.pdf) gives the original forecasting questions.
+- [Credit-spread input preparation (Python)](https://github.com/israeldi/IAQF_Repo/blob/aaac6f6d59bee4c127118e1e24266370c2064cd1/iaqf.py) shows how the team combined the market series, formed the yield spread, and built lagged features.
+- [BART model experiment (R)](https://github.com/israeldi/IAQF_Repo/blob/aaac6f6d59bee4c127118e1e24266370c2064cd1/BART.R) shows the train/test split, model fit, and directional comparison on the combined series.
 
 ### MODEL LEARN WEB
 https://machinelearningmastery.com/time-series-prediction-lstm-recurrent-neural-networks-python-keras/
