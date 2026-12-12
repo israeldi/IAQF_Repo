@@ -7,7 +7,7 @@ Team Submartingale studied U.S. corporate bond credit-spread forecasts for the 2
 
 ## Original report and model code
 
-Team Submartingale was one of five winners in the 2019 student competition. [University of Michigan announcement](https://sites.lsa.umich.edu/quant/july-2019-university-of-michigan-quant-program-students-win-iaqf-student-competition/) · [IAQF results](https://www.iaqf.org/page-1770762)
+Team Submartingale was one of five winners in the 2019 student competition. [University of Michigan Mathematics announcement (PDF, page 4)](https://lsa.umich.edu/content/dam/math-assets/math-document/continuum/ContinuUM%202019.pdf#page=4)
 
 - [Original team report (PDF)](https://github.com/israeldi/IAQF_Repo/blob/aaac6f6d59bee4c127118e1e24266370c2064cd1/IAQF_Umich_Report.pdf) compares Vasicek, random forest, Bayesian additive regression trees (BART), and long short-term memory (LSTM) models. Sections 3.3 and 3.4 explain BART and LSTM. Figure 17 reports error in the predicted spread level and accuracy for the direction of daily changes as separate measures.
 - [Competition problem (PDF)](https://github.com/israeldi/IAQF_Repo/blob/aaac6f6d59bee4c127118e1e24266370c2064cd1/IAQF%20Problem%202019.pdf) gives the original forecasting questions.
