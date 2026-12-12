@@ -14,6 +14,16 @@ Team Submartingale was one of five winners in the 2019 student competition. [Uni
 - [Credit-spread input preparation (Python)](https://github.com/israeldi/IAQF_Repo/blob/aaac6f6d59bee4c127118e1e24266370c2064cd1/iaqf.py) shows how the team combined the market series, formed the yield spread, and built lagged features.
 - [BART model experiment (R)](https://github.com/israeldi/IAQF_Repo/blob/aaac6f6d59bee4c127118e1e24266370c2064cd1/BART.R) shows the train/test split, model fit, and directional comparison on the combined series.
 
+### Saved BART inputs and predictions
+
+Use these files to inspect the team's historical BART results without retraining the model.
+
+- [Combined input and lagged features (CSV)](https://github.com/israeldi/IAQF_Repo/blob/aaac6f6d59bee4c127118e1e24266370c2064cd1/combinedData.csv) contains the credit-spread series and its model inputs.
+- [Saved training predictions (CSV)](https://github.com/israeldi/IAQF_Repo/blob/aaac6f6d59bee4c127118e1e24266370c2064cd1/PRED_TRAIN_BART.csv) pairs observed and fitted spread levels for 3,700 training observations.
+- [Saved test predictions (CSV)](https://github.com/israeldi/IAQF_Repo/blob/aaac6f6d59bee4c127118e1e24266370c2064cd1/PRED_TEST_BART.csv) pairs observed and predicted spread levels for 1,826 held-out observations.
+
+To check the directional comparison in Figure 11 of the report, compare whether `REAL_TEST` and `PRED_TEST` increase between each pair of consecutive rows. With ties counted as no increase, the observed and predicted directions agree on 912 of 1,825 changes, about 50%.
+
 ### MODEL LEARN WEB
 https://machinelearningmastery.com/time-series-prediction-lstm-recurrent-neural-networks-python-keras/
 
