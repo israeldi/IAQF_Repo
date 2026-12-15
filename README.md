@@ -24,6 +24,10 @@ Use these files to inspect the team's historical BART results without retraining
 
 To check the directional comparison in Figure 11 of the report, compare whether `REAL_TEST` and `PRED_TEST` increase between each pair of consecutive rows. With ties counted as no increase, the observed and predicted directions agree on 912 of 1,825 changes, about 50%.
 
+### Run the saved-prediction exercise
+
+Use the [Python exercise on saved credit-spread predictions](lessons/evaluate-bart/) to reproduce the directional score and compare historical level error and directional agreement with simple baselines. [Follow exercise updates in an Atom reader](https://github.com/israeldi/IAQF_Repo/commits/master/lessons/evaluate-bart.atom).
+
 ### MODEL LEARN WEB
 https://machinelearningmastery.com/time-series-prediction-lstm-recurrent-neural-networks-python-keras/
 
